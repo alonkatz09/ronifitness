@@ -320,3 +320,24 @@ section { scroll-margin-top: 82px; }
   }
   .hero img, header img, .logo img { aspect-ratio: auto; }
 }
+@media (max-width: 800px) {
+  img { aspect-ratio: 8 / 10; }
+  picture { display: block; }
+  picture img { width: 100%; }
+}
+@media (max-width: 800px) {
+  img { aspect-ratio: 3 / 4; }
+  .btn-hero-talk { padding: 8px 15px; font-size: .88rem; }
+}
+@media (max-width: 800px) { img { aspect-ratio: 9 / 16; } }
+
+/* Correction: only the hero image is vertical on mobile; other images back to normal. */
+@media (max-width: 800px) {
+  img { aspect-ratio: auto; }
+  .hero {
+    min-height: 150vw;
+    background-image: url("hero-mobile.webp");
+    background-size: cover;
+    background-position: center top;
+  }
+}
