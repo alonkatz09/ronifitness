@@ -295,3 +295,28 @@ section { scroll-margin-top: 82px; }
 @media (prefers-reduced-motion: reduce) {
   .hero .hero-line1 em::after { animation: none; }
 }
+
+/* Mobile: near-square hero, much smaller hero button, smaller radii everywhere. */
+@media (max-width: 800px) {
+  .hero { min-height: 96vw; }
+  .btn-hero-talk {
+    padding: 9px 18px;
+    font-size: .92rem;
+    border-radius: 10px;
+    gap: 7px;
+  }
+  .btn-hero-talk svg { width: 16px; height: 16px; }
+  *, *::before, *::after { border-radius: 10px !important; }
+  .hero, .hero-overlay, section, header, footer, .contact, .faq, .pillars, .disciplines, .testimonials { border-radius: 0 !important; }
+  img { border-radius: 12px !important; }
+  button, a.btn-nav, .btn-outline, input, select, textarea { border-radius: 8px !important; }
+}
+
+/* Mobile: all content images near 1:1, slightly portrait. */
+@media (max-width: 800px) {
+  img {
+    aspect-ratio: 1 / 1.08;
+    object-fit: cover;
+  }
+  .hero img, header img, .logo img { aspect-ratio: auto; }
+}
