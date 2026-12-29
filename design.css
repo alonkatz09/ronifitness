@@ -341,3 +341,38 @@ section { scroll-margin-top: 82px; }
     background-position: center top;
   }
 }
+
+/* Mobile hero: text higher, button lower. Red strip thinner, no upward rounding. */
+@media (max-width: 800px) {
+  .hero { align-items: stretch; }
+  .hero-center {
+    height: 100%;
+    justify-content: flex-start;
+    padding-top: 96px;
+    padding-bottom: 36px;
+    box-sizing: border-box;
+  }
+  .hero-cta-group { margin-top: auto; }
+  .hero-wave-transition { display: none !important; }
+  .disciplines-strip {
+    padding: 10px 8px !important;
+    border-radius: 0 !important;
+    margin-top: 0 !important;
+  }
+  .disciplines-strip-item { gap: 2px; }
+  .disciplines-strip-label { font-size: 1.1rem !important; }
+  .disciplines-strip-num { font-size: .6rem !important; }
+}
+@media (max-width: 800px) {
+  .hero-center { min-height: 150vw; }
+}
+@media (max-width: 800px) {
+  .hero-center { position: static; }
+  .hero-cta-group {
+    position: absolute;
+    bottom: 34px;
+    left: 0; right: 0;
+    margin: 0;
+    z-index: 10;
+  }
+}
