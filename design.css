@@ -454,3 +454,8 @@ section { scroll-margin-top: 82px; }
 @media (max-width: 800px) {
   .btn-hero-talk { padding: 6px 12px !important; font-size: .92rem !important; }
 }
+
+/* Mobile: move hero text and button 5% down. */
+@media (max-width: 800px) {
+  .hero-headline { margin-top: 5vh !important; }
+}
