@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Amatic+SC:wght@400;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="design.css?v=8">
 </head>
 <body>
 
@@ -27,6 +28,16 @@
                 <li><a href="#testimonials" class="nav-link">המלצות</a></li>
                 <li><a href="#contact" class="nav-link">צור קשר</a></li>
             </ul>
+            <details class="project-menu">
+                <summary aria-label="פתיחת תפריט"><span></span><span></span><span></span></summary>
+                <nav aria-label="ניווט בנייד">
+                    <a href="#about" onclick="this.closest('details').open=false">אודות</a>
+                    <a href="#disciplines" onclick="this.closest('details').open=false">סוגי ספורט</a>
+                    <a href="#testimonials" onclick="this.closest('details').open=false">המלצות</a>
+                    <a href="#faq" onclick="this.closest('details').open=false">שאלות נפוצות</a>
+                    <a href="#contact" onclick="this.closest('details').open=false">צור קשר</a>
+                </nav>
+            </details>
             <div class="nav-cta">
                 <a href="#contact" class="btn-nav">מתחילים עכשיו</a>
             </div>
@@ -37,18 +48,9 @@
     <!-- SECTION 1: HERO                                            -->
     <!-- ═══════════════════════════════════════════════════════════ -->
     <section class="hero" id="hero">
-        <video class="hero-video" autoplay muted loop playsinline>
-            <source src="https://videos.pexels.com/video-files/6389051/6389051-uhd_2560_1440_25fps.mp4" type="video/mp4">
-        </video>
         <div class="hero-overlay"></div>
 
         <div class="hero-center">
-
-            <!-- Kicker pill -->
-            <div class="hero-kicker">
-                <span class="hero-kicker-dot"></span>
-                <span class="hero-kicker-text">מאמן אישי · הרצליה · 12 שנות ניסיון</span>
-            </div>
 
             <h1 class="hero-headline">
                 <span class="hero-line1">לזוז, להשתפר, <em>לנצח.</em></span>
@@ -106,7 +108,7 @@
     <section class="about" id="about">
         <div class="about-grid animate-on-scroll">
             <div class="about-image-wrapper">
-                <img src="about.png" alt="רוני - מאמן כושר אישי בהרצליה">
+                <img src="about.webp" alt="רוני - מאמן כושר אישי בהרצליה">
             </div>
             <div class="about-content">
                 <p class="about-tag">מי אתה בעצם?</p>
