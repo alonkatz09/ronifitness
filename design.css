@@ -437,3 +437,20 @@ section { scroll-margin-top: 82px; }
   .nav-cta-long { display: none; }
   .nav-cta-short { display: inline; }
 }
+
+/* Mobile: hero text lower into the marked area; registration button red. */
+@media (max-width: 800px) {
+  .hero-center { padding-top: 185px; }
+  .btn-nav {
+    background: #F1201D !important;
+    color: #fff !important;
+    border-color: #F1201D !important;
+  }
+}
+@media (max-width: 800px) {
+  .btn-hero-talk { padding: 7px 14px !important; font-size: .85rem !important; }
+  .btn-hero-talk svg { width: 14px; height: 14px; }
+}
+@media (max-width: 800px) {
+  .btn-hero-talk { padding: 6px 12px !important; font-size: .92rem !important; }
+}
