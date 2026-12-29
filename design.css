@@ -424,3 +424,16 @@ section { scroll-margin-top: 82px; }
   .nav-container { grid-template-columns: 1fr auto 1fr; }
 }
 @media (max-width: 800px) { .hero-center { padding-top: 112px; } }
+
+/* Mobile: registration button back in bar, hero a touch smaller, text a touch lower. */
+@media (max-width: 800px) {
+  .nav-cta { display: block !important; }
+  .menu-start-now { display: none !important; }
+  .hero, .hero-center { min-height: 108vw; }
+  .hero-center { padding-top: 122px; }
+}
+.nav-cta-short { display: none; }
+@media (max-width: 800px) {
+  .nav-cta-long { display: none; }
+  .nav-cta-short { display: inline; }
+}
